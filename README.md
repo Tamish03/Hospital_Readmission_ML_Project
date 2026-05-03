@@ -214,9 +214,9 @@ Hospital_Readmission_ML_Project/
 
 | Service | Platform | URL |
 |---------|----------|-----|
-| Flask API | [Render](https://render.com) | `https://medirisk-api.onrender.com` |
-| React Frontend | [Vercel](https://vercel.com) | `https://medirisk-ai.vercel.app` |
-| Gradio Demo | [HuggingFace Spaces](https://huggingface.co/spaces) | `https://huggingface.co/spaces/your-username/medirisk` |
+| Flask API | [Render](https://render.com) | `https://hospital-readmission-ml-project.onrender.com` |
+| React Frontend | [Vercel](https://vercel.com) | `https://hospital-readmission-ml-project-ou7bmet8y-tamish03s-projects.vercel.app/` |
+| Gradio Demo | [HuggingFace Spaces](https://huggingface.co/spaces) | `https://huggingface.co/spaces/Tamish/ML_Project` |
 
 ### Deploy to Render (Free)
 1. Push `backend/` to GitHub
@@ -258,6 +258,6 @@ This project is licensed under the MIT License.
 
 <div align="center">
 
-**Built with 💙 by [Sarthak]** | [Portfolio](https://your-portfolio.com) | [LinkedIn](https://linkedin.com)
+** By [Sarthak Bhide]** 
 
 </div>
